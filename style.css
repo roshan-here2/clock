@@ -1,0 +1,39 @@
+body {
+    background: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'DS-Digital', monospace;
+
+}
+
+.clock {
+    border: 3px solid;
+    border-image: linear-gradient(45deg, pink, orange) 1;
+    padding: 30px 50px;
+    border-radius: 20px;
+    color: #ffb6c1;
+    font-size: 70px;
+    letter-spacing: 5px;
+    position: relative;
+    
+}
+
+.ampm {
+    font-size: 20px;
+    position: absolute;
+    right: 20px;
+    bottom: 15px;
+    color: #ffc0cb;
+}
+
+.label {
+    position: absolute;
+    bottom: -20px;
+    width: 100%;
+    font-size: 12px;
+    color: #aaa;
+    letter-spacing: 2px;
+    padding-left: 25%;
+}
